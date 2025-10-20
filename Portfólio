@@ -1,0 +1,155 @@
+/*
+  Portfolio React component for Emile Cardoso
+  - Modern, visual, formal style using Tailwind CSS
+  - Default export: Portfolio
+  - Replace the placeholder image at /public/photo.jpg with the user's photo
+  - Instructions to deploy on GitHub Pages or Vercel are at the bottom of this file
+
+  Usage:
+  - Place this file in a React app (e.g. src/components/Portfolio.jsx)
+  - Ensure TailwindCSS is configured in the project
+  - Put your photo in public/photo.jpg (or update the path in the <img> tag)
+*/
+
+import React from 'react';
+
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-800 antialiased p-6">
+      <div className="max-w-4xl mx-auto bg-white shadow-lg rounded-2xl overflow-hidden">
+        <div className="md:flex">
+          <aside className="md:w-1/3 bg-gradient-to-b from-white to-gray-100 p-8 flex flex-col items-center text-center">
+            <div className="w-36 h-36 rounded-full overflow-hidden shadow-md ring-1 ring-gray-200">
+              {/* Replace '/photo.jpg' with your image path (e.g. '/photo.jpg') */}
+              <img src="/photo.jpg" alt="Emile Cardoso" className="w-full h-full object-cover" />
+            </div>
+
+            <h1 className="mt-6 text-2xl font-semibold">Emile Cardoso</h1>
+            <p className="text-sm mt-1 text-gray-600">Analista de Recursos Humanos • Psicóloga Organizacional</p>
+
+            <div className="mt-4 text-xs text-gray-500">
+              <p>Feira de Santana, Bahia</p>
+              <p className="mt-2">📧 <a href="mailto:emile.psi.rh@gmail.com" className="text-blue-600 hover:underline">emile.psi.rh@gmail.com</a></p>
+              <p className="mt-1">🔗 <a href="https://www.linkedin.com/in/emilecardoso-b3799896" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">linkedin.com/in/emilecardoso-b3799896</a></p>
+            </div>
+
+            <div className="mt-6 w-full">
+              <h3 className="text-xs uppercase tracking-wide text-gray-500">Formação</h3>
+              <p className="mt-1 text-sm">MBA em Gestão Estratégica de Pessoas e Talentos — FACULESTE (Concluído)</p>
+              <p className="mt-1 text-sm">Bacharelado em Psicologia — UNIFACS</p>
+              <p className="mt-1 text-sm">Técnica em Recursos Humanos — EPTEC-BA</p>
+            </div>
+
+            <div className="mt-6 w-full">
+              <a href="mailto:emile.psi.rh@gmail.com" className="block text-center bg-blue-700 hover:bg-blue-600 text-white font-medium py-2 rounded-lg">Entrar em contato</a>
+            </div>
+          </aside>
+
+          <main className="md:w-2/3 p-8">
+            <section>
+              <h2 className="text-lg font-semibold">Resumo Profissional</h2>
+              <p className="mt-3 text-gray-700 leading-relaxed">Profissional com mais de 10 anos de experiência em Recursos Humanos e Psicologia Organizacional. Experiência consolidada em recrutamento e seleção por competências, gestão de folha e benefícios, avaliação psicológica e desenvolvimento humano. Foco em promover melhorias contínuas e soluções estratégicas alinhadas aos objetivos organizacionais.</p>
+            </section>
+
+            <section className="mt-6">
+              <h2 className="text-lg font-semibold">Experiência</h2>
+
+              <div className="mt-3">
+                <h3 className="font-medium">Rios Network — Analista de Recursos Humanos</h3>
+                <p className="text-sm text-gray-600">Feira de Santana | 02/2024 – Atual</p>
+                <ul className="list-disc ml-5 mt-2 text-gray-700">
+                  <li>Gerenciamento de processos de recrutamento e seleção.</li>
+                  <li>Administração de folha de pagamento, benefícios e bonificações.</li>
+                  <li>Implementação de rotinas administrativas e financeiras de RH.</li>
+                </ul>
+              </div>
+
+              <div className="mt-4">
+                <h3 className="font-medium">Conselho Federal de Psicologia — Psicóloga</h3>
+                <p className="text-sm text-gray-600">07/2024 – Atual</p>
+                <ul className="list-disc ml-5 mt-2 text-gray-700">
+                  <li>Atendimento clínico e organizacional; aplicação de avaliações psicológicas.</li>
+                </ul>
+              </div>
+
+              <div className="mt-4">
+                <h3 className="font-medium">Secretaria de Segurança Pública (CICOM) — Atendimento de Emergência</h3>
+                <p className="text-sm text-gray-600">07/2016 – 08/2024</p>
+                <ul className="list-disc ml-5 mt-2 text-gray-700">
+                  <li>Atendimento emergencial, registro de ocorrências e encaminhamentos a órgãos competentes.</li>
+                  <li>Mediação de conflitos e suporte à população.</li>
+                </ul>
+              </div>
+
+            </section>
+
+            <section className="mt-6">
+              <h2 className="text-lg font-semibold">Competências</h2>
+              <div className="mt-3 grid grid-cols-2 gap-4 text-gray-700">
+                <ul className="list-disc ml-5">
+                  <li>Recrutamento & Seleção</li>
+                  <li>Avaliação Psicológica</li>
+                  <li>Consultoria de RH</li>
+                  <li>Desenvolvimento de Pessoas</li>
+                </ul>
+                <ul className="list-disc ml-5">
+                  <li>Gestão de Folha e Benefícios</li>
+                  <li>Planejamento e Organização</li>
+                  <li>Comunicação e Escuta Ativa</li>
+                  <li>Excel Intermediário</li>
+                </ul>
+              </div>
+            </section>
+
+            <section className="mt-6">
+              <h2 className="text-lg font-semibold">Certificações</h2>
+              <p className="mt-3 text-gray-700">Gestão por Competências; Recrutamento e Seleção por Competências; Formação em RH Generalista; Gestão de Alta Performance; Avaliação Psicológica; Desenvolvimento Emocional; Assistente de Contabilidade (SENAI).</p>
+            </section>
+
+            <section className="mt-6">
+              <h2 className="text-lg font-semibold">Valores e Abordagem</h2>
+              <p className="mt-3 text-gray-700">Empatia, ética profissional, foco em resultados e desenvolvimento contínuo. Acredito que o capital humano é o principal diferencial competitivo das organizações e trabalho para alinhar pessoas e objetivos estratégicos.</p>
+            </section>
+
+            <section className="mt-6">
+              <h2 className="text-lg font-semibold">Projetos e Atividades Relevantes</h2>
+              <ul className="list-disc ml-5 mt-3 text-gray-700">
+                <li>Implementação de rotinas administrativas e financeiras integradas a processos de RH.</li>
+                <li>Condução de avaliações psicológicas para diagnóstico e orientação vocacional.</li>
+                <li>Treinamentos de desenvolvimento emocional e integração de equipes.</li>
+              </ul>
+            </section>
+
+            <footer className="mt-8 border-t pt-6 text-sm text-gray-500">
+              <p>Disponível para oportunidades nas áreas de Psicologia Organizacional e Recursos Humanos. Para contato direto, utilize o e-mail acima ou o LinkedIn.</p>
+            </footer>
+
+          </main>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/*
+  DEPLOY & USO
+
+  1) Instalar Tailwind CSS em um projeto React (por exemplo, criado com `create-react-app`):
+     - https://tailwindcss.com/docs/guides/create-react-app
+
+  2) Salvar este arquivo em src/components/Portfolio.jsx e importá-lo em src/App.jsx:
+     import Portfolio from './components/Portfolio';
+     function App() { return <Portfolio /> }
+
+  3) Substituir a imagem placeholder:
+     - Coloque a foto profissional em public/photo.jpg ou altere a tag <img src="/photo.jpg" /> para o caminho correto.
+
+  4) Deploy:
+     - GitHub Pages: criar repositório, push do projeto e ativar Pages (build com gh-pages package).
+     - Vercel: conectar repositório e fazer deploy automático (recomendado pela simplicidade).
+
+  Se desejar, posso:
+  - gerar os arquivos HTML estáticos em vez de React, ou
+  - criar o repositório GitHub pronto com instruções de deploy, ou
+  - ajustar textos/idioma e layout após receber sua foto profissional.
+*/
